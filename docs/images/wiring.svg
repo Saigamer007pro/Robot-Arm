@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 900" width="1180" height="900" font-family="Verdana, sans-serif"><rect width="1180" height="900" fill="#e9e4d8"/>
+<rect x="480" y="40" width="220" height="410" rx="8" fill="#20242b" stroke="#20242b" stroke-width="2"/>
+<text x="590.0" y="66" font-size="15" text-anchor="middle" fill="#fff" font-weight="bold">ESP32 (30 pins)</text>
+<rect x="40" y="40" width="280" height="236" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="180.0" y="66" font-size="15" text-anchor="middle" fill="#20242b" font-weight="bold">6 potentiometers: middle leg</text>
+<text x="300" y="89" font-size="14" text-anchor="end" fill="#20242b">Turn</text>
+<polyline points="320,84 480,84" fill="none" stroke="#1f77b4" stroke-width="4" stroke-linejoin="round"/>
+<text x="494" y="89" font-size="14" text-anchor="start" fill="#fff">VP (36)</text>
+<text x="300" y="119" font-size="14" text-anchor="end" fill="#20242b">Shoulder</text>
+<polyline points="320,114 480,114" fill="none" stroke="#c67b1c" stroke-width="4" stroke-linejoin="round"/>
+<text x="494" y="119" font-size="14" text-anchor="start" fill="#fff">VN (39)</text>
+<text x="300" y="149" font-size="14" text-anchor="end" fill="#20242b">Elbow</text>
+<polyline points="320,144 480,144" fill="none" stroke="#1d8a5f" stroke-width="4" stroke-linejoin="round"/>
+<text x="494" y="149" font-size="14" text-anchor="start" fill="#fff">D34</text>
+<text x="300" y="179" font-size="14" text-anchor="end" fill="#20242b">Wrist</text>
+<polyline points="320,174 480,174" fill="none" stroke="#7b5cc4" stroke-width="4" stroke-linejoin="round"/>
+<text x="494" y="179" font-size="14" text-anchor="start" fill="#fff">D35</text>
+<text x="300" y="209" font-size="14" text-anchor="end" fill="#20242b">Twist</text>
+<polyline points="320,204 480,204" fill="none" stroke="#c92f6b" stroke-width="4" stroke-linejoin="round"/>
+<text x="494" y="209" font-size="14" text-anchor="start" fill="#fff">D32</text>
+<text x="300" y="239" font-size="14" text-anchor="end" fill="#20242b">Trigger</text>
+<polyline points="320,234 480,234" fill="none" stroke="#5b6f2a" stroke-width="4" stroke-linejoin="round"/>
+<text x="494" y="239" font-size="14" text-anchor="start" fill="#fff">D33</text>
+<rect x="40" y="276" width="280" height="176" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="180.0" y="302" font-size="15" text-anchor="middle" fill="#20242b" font-weight="bold">Buttons: one leg each</text>
+<text x="300" y="325" font-size="14" text-anchor="end" fill="#20242b">MOVE (on the handle)</text>
+<polyline points="320,320 480,320" fill="none" stroke="#1f77b4" stroke-width="4" stroke-linejoin="round"/>
+<text x="494" y="325" font-size="14" text-anchor="start" fill="#fff">D25</text>
+<text x="300" y="355" font-size="14" text-anchor="end" fill="#20242b">REC</text>
+<polyline points="320,350 480,350" fill="none" stroke="#c67b1c" stroke-width="4" stroke-linejoin="round"/>
+<text x="494" y="355" font-size="14" text-anchor="start" fill="#fff">D26</text>
+<text x="300" y="385" font-size="14" text-anchor="end" fill="#20242b">PLAY</text>
+<polyline points="320,380 480,380" fill="none" stroke="#1d8a5f" stroke-width="4" stroke-linejoin="round"/>
+<text x="494" y="385" font-size="14" text-anchor="start" fill="#fff">D27</text>
+<text x="300" y="415" font-size="14" text-anchor="end" fill="#20242b">STOP, contact NO</text>
+<polyline points="320,410 480,410" fill="none" stroke="#7b5cc4" stroke-width="4" stroke-linejoin="round"/>
+<text x="494" y="415" font-size="14" text-anchor="start" fill="#fff">D14</text>
+<rect x="860" y="40" width="280" height="206" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="1000.0" y="66" font-size="15" text-anchor="middle" fill="#20242b" font-weight="bold">Motor board (PCA9685)</text>
+<text x="880" y="89" font-size="14" text-anchor="start" fill="#20242b">GND</text>
+<polyline points="700,84 860,84" fill="none" stroke="#20242b" stroke-width="4" stroke-linejoin="round"/>
+<text x="686" y="89" font-size="14" text-anchor="end" fill="#fff">GND</text>
+<text x="880" y="119" font-size="14" text-anchor="start" fill="#20242b">SCL</text>
+<polyline points="700,114 860,114" fill="none" stroke="#1f77b4" stroke-width="4" stroke-linejoin="round"/>
+<text x="686" y="119" font-size="14" text-anchor="end" fill="#fff">D22</text>
+<text x="880" y="149" font-size="14" text-anchor="start" fill="#20242b">SDA</text>
+<polyline points="700,144 860,144" fill="none" stroke="#c67b1c" stroke-width="4" stroke-linejoin="round"/>
+<text x="686" y="149" font-size="14" text-anchor="end" fill="#fff">D21</text>
+<text x="880" y="179" font-size="14" text-anchor="start" fill="#20242b">VCC</text>
+<polyline points="700,174 860,174" fill="none" stroke="#d98b1a" stroke-width="4" stroke-linejoin="round"/>
+<text x="686" y="179" font-size="14" text-anchor="end" fill="#fff">3V3</text>
+<text x="880" y="209" font-size="14" text-anchor="start" fill="#20242b">V+</text>
+<polyline points="700,204 860,204" fill="none" stroke="#c9431f" stroke-width="4" stroke-linejoin="round"/>
+<text x="686" y="209" font-size="14" text-anchor="end" fill="#fff">VIN</text>
+<rect x="860" y="276" width="280" height="176" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="1000.0" y="302" font-size="15" text-anchor="middle" fill="#20242b" font-weight="bold">Light (KY-016)</text>
+<text x="880" y="325" font-size="14" text-anchor="start" fill="#20242b">GND or -</text>
+<polyline points="700,320 860,320" fill="none" stroke="#20242b" stroke-width="4" stroke-linejoin="round"/>
+<text x="686" y="325" font-size="14" text-anchor="end" fill="#fff">GND</text>
+<text x="880" y="355" font-size="14" text-anchor="start" fill="#20242b">R</text>
+<polyline points="700,350 860,350" fill="none" stroke="#1f77b4" stroke-width="4" stroke-linejoin="round"/>
+<text x="686" y="355" font-size="14" text-anchor="end" fill="#fff">D16</text>
+<text x="880" y="385" font-size="14" text-anchor="start" fill="#20242b">G</text>
+<polyline points="700,380 860,380" fill="none" stroke="#c67b1c" stroke-width="4" stroke-linejoin="round"/>
+<text x="686" y="385" font-size="14" text-anchor="end" fill="#fff">D17</text>
+<text x="880" y="415" font-size="14" text-anchor="start" fill="#20242b">B</text>
+<polyline points="700,410 860,410" fill="none" stroke="#1d8a5f" stroke-width="4" stroke-linejoin="round"/>
+<text x="686" y="415" font-size="14" text-anchor="end" fill="#fff">D18</text>
+<text x="590.0" y="500" font-size="16" text-anchor="middle" fill="#20242b" font-weight="bold">The other legs</text>
+<text x="590.0" y="524" font-size="14" text-anchor="middle" fill="#20242b">Every potentiometer: one outside leg to 3V3 and the other to GND. Every button and STOP's NO contact: the second leg to GND.</text>
+<text x="590.0" y="546" font-size="14" text-anchor="middle" fill="#20242b">Take this 3V3 and GND from the VCC and GND pins at the free end of the motor board, and go from part to part with one wire.</text>
+<text x="590.0" y="590" font-size="16" text-anchor="middle" fill="#20242b" font-weight="bold">Power for the motors</text>
+<rect x="40" y="612" width="180" height="80" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="130" y="646" font-size="15" text-anchor="middle" fill="#20242b" font-weight="bold">6 V supply</text>
+<text x="130" y="670" font-size="13" text-anchor="middle" fill="#20242b">5 A</text>
+<rect x="290" y="612" width="180" height="80" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="380" y="646" font-size="15" text-anchor="middle" fill="#20242b" font-weight="bold">Power socket</text>
+<text x="380" y="670" font-size="13" text-anchor="middle" fill="#20242b">screw terminals</text>
+<rect x="540" y="612" width="180" height="80" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="630" y="646" font-size="15" text-anchor="middle" fill="#20242b" font-weight="bold">STOP</text>
+<text x="630" y="670" font-size="13" text-anchor="middle" fill="#20242b">contact NC</text>
+<rect x="790" y="612" width="180" height="80" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="880" y="646" font-size="15" text-anchor="middle" fill="#20242b" font-weight="bold">Motor board</text>
+<text x="880" y="670" font-size="13" text-anchor="middle" fill="#20242b">green terminal</text>
+<polyline points="220,652 290,652" fill="none" stroke="#20242b" stroke-width="6" stroke-linejoin="round"/>
+<polyline points="470,636 540,636" fill="none" stroke="#c9431f" stroke-width="6" stroke-linejoin="round"/>
+<polyline points="720,636 790,636" fill="none" stroke="#c9431f" stroke-width="6" stroke-linejoin="round"/>
+<text x="755" y="628" font-size="16" text-anchor="middle" fill="#c9431f" font-weight="bold">+</text>
+<polyline points="440,692 440,714 830,714 830,692" fill="none" stroke="#20242b" stroke-width="6" stroke-linejoin="round"/>
+<text x="635" y="734" font-size="18" text-anchor="middle" fill="#20242b" font-weight="bold">-</text>
+<rect x="1010" y="612" width="130" height="80" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="1075" y="646" font-size="15" text-anchor="middle" fill="#20242b" font-weight="bold">Capacitor</text>
+<text x="1075" y="670" font-size="13" text-anchor="middle" fill="#20242b">stripe to -</text>
+<polyline points="970,636 1010,636" fill="none" stroke="#c9431f" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="970,670 1010,670" fill="none" stroke="#20242b" stroke-width="4" stroke-linejoin="round"/>
+<text x="590.0" y="776" font-size="15" text-anchor="middle" fill="#20242b" font-weight="bold">Motors: plug them into the motor board, brown or black wire to GND (the edge of the board)</text>
+<rect x="40" y="794" width="170" height="40" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="125" y="819" font-size="14" text-anchor="middle" fill="#20242b">0: turn</text>
+<rect x="225" y="794" width="170" height="40" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="310" y="819" font-size="14" text-anchor="middle" fill="#20242b">1: shoulder</text>
+<rect x="410" y="794" width="170" height="40" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="495" y="819" font-size="14" text-anchor="middle" fill="#20242b">2: elbow</text>
+<rect x="595" y="794" width="170" height="40" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="680" y="819" font-size="14" text-anchor="middle" fill="#20242b">3: wrist</text>
+<rect x="780" y="794" width="170" height="40" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="865" y="819" font-size="14" text-anchor="middle" fill="#20242b">4: twist</text>
+<rect x="965" y="794" width="170" height="40" rx="8" fill="#fffaf0" stroke="#20242b" stroke-width="2"/>
+<text x="1050" y="819" font-size="14" text-anchor="middle" fill="#20242b">5: claw</text>
+<text x="590.0" y="868" font-size="15" text-anchor="middle" fill="#c9431f" font-weight="bold">Never connect 6 V to 3V3 or VCC. Check + and - twice before you switch it on.</text>
+</svg>

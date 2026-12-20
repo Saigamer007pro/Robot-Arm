@@ -11,7 +11,7 @@ enum Joint { TURN, SHOULDER, ELBOW, WRIST, TWIST, CLAW, JOINTS };
 //   ELBOW     0 = straight, + = bending down
 //   WRIST     0 = straight, + = up
 //   TWIST     0 = flat, + = to the right
-//   CLAW      0 = closed, 45 = open
+//   CLAW      0 = closed, 90 = open
 struct Pose { float a[JOINTS]; };
 
 struct Light { uint8_t r, g, b; };
@@ -25,7 +25,7 @@ extern const float LOWEST[JOINTS], HIGHEST[JOINTS];   // how far each joint may 
 extern const float SPEED[JOINTS], ACCEL[JOINTS];      // degrees per second, and per second per second
 
 // Sizes in mm, the same as in hardware/arm.py
-constexpr float SHOULDER_HEIGHT = 108.5f, UPPER = 130, FORE = 105, HAND = 130.7f;
+constexpr float SHOULDER_HEIGHT = 110.5f, UPPER = 130, FORE = 105, HAND = 146.3f;
 
 struct Point { float out, up; };                      // from the middle of the base, and from the desk
 Point wristAt(const Pose& p);

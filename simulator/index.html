@@ -88,8 +88,10 @@ const joint = (name, parent, x, y, z) => {
   g.position.set(x, y, z); (joints[parent] || scene).add(g);
   return joints[name] = g;
 };
-joint('base', '', 0, 0, 0); joint('turn', 'base', 0, 0, 59); joint('upper', 'turn', 0, 0, 49.5); joint('fore', 'upper', 130, 0, 0);
-joint('hand', 'fore', 105, 0, 0); joint('palm', 'hand', 51.5, 0, 0); joint('finger1', 'palm', 27.2, -14, 13.5); joint('finger2', 'palm', 27.2, 14, 13.5);
+joint('base', '', 0, 0, 0); joint('turn', 'base', 0, 0, 61); joint('upper', 'turn', 0, 0, 49.5); joint('fore', 'upper', 130, 0, 0);
+joint('hand', 'fore', 105, 0, 0); joint('palm', 'hand', 51.5, 0, 0); joint('drive', 'palm', 33, 0, 0);
+const AT = [60, -60, 180];                         // where the claw's three fingers are
+AT.forEach((a, i) => joint('finger' + (i + 1), 'palm', 36.8, 24 * Math.cos(a * RAD), 24 * Math.sin(a * RAD)));
 joint('box', '', 25, -260, 0); joint('s_turn', 'box', 48, 0, 58); joint('s_upper', 's_turn', 0, 0, 62); joint('s_fore', 's_upper', 65, 0, 0);
 joint('s_hand', 's_fore', 52.5, 0, 0); joint('s_handle', 's_hand', 0, 0, 0); joint('s_trigger', 's_handle', 53, 0, -22.5);
 
@@ -98,8 +100,8 @@ function bend(p, pre, a) {
   joints[pre + 'upper'].rotation.y = -(90 - a[1]) * RAD;
   joints[pre + 'fore'].rotation.y = a[2] * RAD;
   joints[pre + 'hand'].rotation.y = -a[3] * RAD;
-  if (p) { joints.palm.rotation.x = a[4] * RAD; joints.finger1.rotation.z = -a[5] * RAD; joints.finger2.rotation.z = a[5] * RAD; }
-  else { joints.s_handle.rotation.x = a[4] * RAD; joints.s_trigger.rotation.y = a[5] * 25 / 45 * RAD; }
+  if (p) { joints.palm.rotation.x = a[4] * RAD; joints.drive.rotation.x = -a[5] * RAD; AT.forEach((at, i) => joints['finger' + (i + 1)].rotation.x = (at + a[5]) * RAD); }
+  else { joints.s_handle.rotation.x = a[4] * RAD; joints.s_trigger.rotation.y = a[5] * 25 / 90 * RAD; }
 }
 let lampMaterial;
 for (const [name, group, colour, data] of MODELS) {
@@ -114,21 +116,22 @@ for (const [name, group, colour, data] of MODELS) {
 }
 
 // ---------------- something to pick up ----------------
-const SIZE = 24, cube = new THREE.Mesh(new THREE.BoxGeometry(SIZE, SIZE, SIZE), new THREE.MeshStandardMaterial({ color: '#2f7fc4', roughness: 0.6 }));
-cube.castShadow = cube.receiveShadow = true;
-const START = [215, -45, SIZE / 2];
-cube.position.set(...START); scene.add(cube);
+const SIZE = 28, ball = new THREE.Mesh(new THREE.SphereGeometry(SIZE / 2, 40, 24), new THREE.MeshStandardMaterial({ color: '#2f7fc4', roughness: 0.6 }));
+ball.castShadow = ball.receiveShadow = true;
+const START = [165, -45, SIZE / 2];
+ball.position.set(...START); scene.add(ball);
+const GRIP = 86;                                   // palm to the middle of what it holds
 let held = false, fall = 0;
-function cubePhysics(dt, claw, before) {
-  const grip = joints.palm.localToWorld(new THREE.Vector3(27.2 + 41, 0, 16.5));
-  const near = grip.distanceTo(cube.getWorldPosition(new THREE.Vector3())) < 24;
-  if (!held && near && claw < 14 && before >= 14) { held = true; fall = 0; joints.palm.attach(cube); }
-  if (held && claw > 20) { held = false; scene.attach(cube); cube.rotation.set(0, 0, cube.rotation.z); }
-  if (!held && cube.position.z > SIZE / 2) { fall += 5000 * dt; cube.position.z = Math.max(SIZE / 2, cube.position.z - fall * dt); }
+function ballPhysics(dt, claw, before) {
+  const grip = joints.palm.localToWorld(new THREE.Vector3(GRIP, 0, 0));
+  const near = grip.distanceTo(ball.getWorldPosition(new THREE.Vector3())) < 24;
+  if (!held && near && claw < 50 && before >= 50) { held = true; fall = 0; joints.palm.attach(ball); }
+  if (held && claw > 56) { held = false; scene.attach(ball); ball.rotation.set(0, 0, ball.rotation.z); }
+  if (!held && ball.position.z > SIZE / 2) { fall += 5000 * dt; ball.position.z = Math.max(SIZE / 2, ball.position.z - fall * dt); }
 }
 
 // ---------------- controls ----------------
-const NAMES = [['Turn', -90, 90, 0], ['Shoulder', -30, 100, 0], ['Elbow', 0, 130, 90], ['Wrist', -90, 90, 0], ['Twist', -90, 90, 0], ['Trigger', 0, 45, 0]];
+const NAMES = [['Turn', -90, 90, 0], ['Shoulder', -30, 100, 0], ['Elbow', 0, 130, 90], ['Wrist', -90, 90, 0], ['Twist', -90, 90, 0], ['Trigger', 0, 90, 0]];
 const sliders = NAMES.map(([name, lo, hi, v]) => {
   const l = document.createElement('label'), s = document.createElement('input');
   Object.assign(s, { type: 'range', min: lo, max: hi, step: 0.5, value: v });
@@ -136,7 +139,7 @@ const sliders = NAMES.map(([name, lo, hi, v]) => {
   s.addEventListener('input', endDemo);
   return s;
 });
-const small = [0, 0, 90, 0, 0, 45], down = { rec: 0, play: 0 };
+const small = [0, 0, 90, 0, 0, 90], down = { rec: 0, play: 0 };
 let moving = true, stopped = false, demo = null;
 const toggle = (id, on) => $(id).setAttribute('aria-pressed', on);
 $('move').onclick = () => { endDemo(); moving = !moving; toggle('move', moving); };
@@ -145,24 +148,24 @@ const tap = id => { down[id] = 0.12; };                // seconds left, so a slo
 $('rec').onclick = () => { if (arm.state() === 0) return; tap('rec'); };
 $('play').onclick = () => { endDemo(); if (arm.state() !== 4) { moving = false; toggle('move', false); } tap('play'); };
 
-// "Show me": pick the cube up and put it down somewhere else
-const STEPS = [
-  [1.2, [-12, 26, 105, -42, 0, 45]], [1.3, 'down'], [0.7, 'close'], [1.2, 'lift'], [1.5, [38, 26, 95, -42, 0, 0]], [1.3, 'down2'], [0.6, 'open'], [1.2, [38, 20, 95, -40, 0, 45]], [1.6, [0, 0, 90, 0, 0, 45]]];
+// "Show me": pick the ball up and put it down somewhere else
+const STEPS = [[1.4], [1.1], [0.6], [1.2], [1.5], [1.1], [0.5], [1.2], [1.6, [0, 0, 90, 0, 0, 90]]];
 function reach(out, up, pitch, turn, claw) {          // the joint angles that bring the claw to a place
-  const w = [out - 119.7 * Math.cos(pitch * RAD) + 16.5 * Math.sin(pitch * RAD), up - 119.7 * Math.sin(pitch * RAD) - 16.5 * Math.cos(pitch * RAD) - 108.5];
+  const far = 51.5 + GRIP, w = [out - far * Math.cos(pitch * RAD), up - far * Math.sin(pitch * RAD) - 110.5];
   const d = Math.hypot(...w), el = Math.atan2(w[1], w[0]) / RAD;
   const s = el + Math.acos((130 * 130 + d * d - 105 * 105) / (260 * d)) / RAD;
   const e = 180 - Math.acos((130 * 130 + 105 * 105 - d * d) / (2 * 130 * 105)) / RAD;
   return [turn, 90 - s, e, pitch - (s - e), 0, claw];
 }
 const R = Math.hypot(START[0], START[1]), T = Math.atan2(START[1], START[0]) / RAD;
-STEPS[0][1] = reach(R, 95, -50, T, 45); STEPS[1][1] = reach(R, 22, -50, T, 45); STEPS[2][1] = reach(R, 22, -50, T, 8); STEPS[3][1] = reach(R, 110, -50, T, 8);
-STEPS[4][1] = reach(R, 110, -50, 35, 8); STEPS[5][1] = reach(R, 22, -50, 35, 8); STEPS[6][1] = reach(R, 22, -50, 35, 45); STEPS[7][1] = reach(R, 110, -50, 35, 45);
+const SHUT = 45;                                       // the claw around the ball
+[[85, T, 90], [14, T, 90], [14, T, SHUT], [85, T, SHUT], [85, 35, SHUT], [15, 35, SHUT], [15, 35, 90], [85, 35, 90]]
+  .forEach(([up, turn, claw], i) => STEPS[i][1] = reach(R, up, -90, turn, claw));
 function endDemo() { demo = null; $('demo').textContent = 'Show me'; }
 $('demo').onclick = () => {
   if (demo) return endDemo();
-  if (held) { held = false; scene.attach(cube); }
-  cube.position.set(...START); cube.rotation.set(0, 0, 0);
+  if (held) { held = false; scene.attach(ball); }
+  ball.position.set(...START); ball.rotation.set(0, 0, 0);
   stopped = false; moving = true; toggle('stop', false); toggle('move', true);
   if (arm.state() === 0 || arm.state() === 4) tap('play');
   demo = { step: 0, t: -0.6, from: [...small] };
@@ -171,23 +174,23 @@ $('demo').onclick = () => {
 function runDemo(dt) {
   if ((demo.t += dt) < 0) return;
   const [time, to] = STEPS[demo.step], k = Math.min(1, demo.t / time), e = k * k * (3 - 2 * k);
-  sliders.forEach((s, i) => s.value = i === 5 ? 45 - (demo.from[5] + (to[5] - demo.from[5]) * e) : demo.from[i] + (to[i] - demo.from[i]) * e);
+  sliders.forEach((s, i) => s.value = i === 5 ? 90 - (demo.from[5] + (to[5] - demo.from[5]) * e) : demo.from[i] + (to[i] - demo.from[i]) * e);
   if (demo.t > time + 0.35) { if (++demo.step === STEPS.length) endDemo(); else { demo.t = 0; demo.from = [...to]; } }
 }
 
 // ---------------- every picture ----------------
 const TEXT = ['Asleep. Press PLAY to wake it up.', 'Setup', '', '', 'Repeating the recording. Press MOVE or PLAY to stop.'];
-let last = performance.now(), left = 0, before = 45, shown = '';
+let last = performance.now(), left = 0, before = 90, shown = '';
 function step(dt) {
   if (demo) runDemo(dt);
-  sliders.forEach((s, i) => small[i] = i === 5 ? 45 - s.value : +s.value);
+  sliders.forEach((s, i) => small[i] = i === 5 ? 90 - s.value : +s.value);
   floats(arm.small()).set(small);
   arm.update(moving | (down.rec > 0) << 1 | (down.play > 0) << 2 | stopped << 3, dt);
   down.rec -= dt; down.play -= dt;
   const big = floats(arm.big());
   bend(false, 's_', small); bend(true, '', big);
   scene.updateMatrixWorld();
-  cubePhysics(dt, big[5], before);
+  ballPhysics(dt, big[5], before);
   before = big[5];
 }
 function frame(now) {

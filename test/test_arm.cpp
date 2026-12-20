@@ -48,11 +48,11 @@ struct Bench {                       // an arm with someone holding the small on
 };
 
 int main() {
-  const Pose A = {{30, 40, 60, 10, -45, 10}}, B = {{-40, 10, 100, -20, 60, 45}};
+  const Pose A = {{30, 40, 60, 10, -45, 20}}, B = {{-40, 10, 100, -20, 60, 90}};
   {
     Point w = wristAt(HOME), c = clawAt(HOME);
-    check(fabsf(w.out - 105) < 0.1f && fabsf(w.up - 238.5f) < 0.1f, "wrist is in the right place");
-    check(fabsf(c.out - 235.7f) < 0.1f && fabsf(c.up - 238.5f) < 0.1f, "claw is in the right place");
+    check(fabsf(w.out - 105) < 0.1f && fabsf(w.up - 240.5f) < 0.1f, "wrist is in the right place");
+    check(fabsf(c.out - 251.3f) < 0.1f && fabsf(c.up - 240.5f) < 0.1f, "claw is in the right place");
     check(!hitsSomething(HOME) && !hitsSomething(A) && !hitsSomething(B), "normal poses are allowed");
     Pose low = {{0, 100, 60, 0, 0, 0}};
     check(hitsSomething(low), "a claw in the desk is noticed");

@@ -65,7 +65,7 @@ static Pose readSmallArm() {
   Pose p;
   for (int i = 0; i < JOINTS; i++) {
     float turned = (potDegrees(i) - zero[i]) * POT_WAY[i];
-    if (i == CLAW) turned *= 45.0f / TRIGGER_TURN;
+    if (i == CLAW) turned *= 90.0f / TRIGGER_TURN;
     p.a[i] = HOME.a[i] + turned;
   }
   return p;

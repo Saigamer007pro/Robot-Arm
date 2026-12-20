@@ -1,11 +1,11 @@
 #include "Arm.h"
 #include <math.h>
 
-const Pose HOME = {{0, 0, 90, 0, 0, 45}};
+const Pose HOME = {{0, 0, 90, 0, 0, 90}};
 const float LOWEST[JOINTS] = {-90, -30, 0, -90, -90, 0};
-const float HIGHEST[JOINTS] = {90, 100, 130, 90, 90, 45};
-const float SPEED[JOINTS] = {90, 60, 75, 120, 180, 180};
-const float ACCEL[JOINTS] = {300, 200, 250, 500, 800, 1200};
+const float HIGHEST[JOINTS] = {90, 100, 130, 90, 90, 90};
+const float SPEED[JOINTS] = {90, 60, 75, 120, 180, 300};
+const float ACCEL[JOINTS] = {300, 200, 250, 500, 800, 2400};
 
 static const float DEG = 3.14159265f / 180;
 static float limit(float v, float lo, float hi) { return v < lo ? lo : v > hi ? hi : v; }
@@ -22,14 +22,13 @@ Point clawAt(const Pose& p) { return along(wristAt(p), HAND, foreAngle(p) + p.a[
 // Is a ball of this size touching the desk, the turntable or the tower?
 static bool ballHits(Point p, float r) {
   float out = fabsf(p.out);
-  return p.up < r || (out < 43 + r && p.up < 66 + r) || (out < 33 + r && p.up < 129 + r);
+  return p.up < r || (out < 43 + r && p.up < 68 + r) || (out < 33 + r && p.up < 131 + r);
 }
 bool hitsSomething(const Pose& p) {
   Point w = wristAt(p);
   float angle = foreAngle(p) + p.a[WRIST];
-  // an open claw is wider, and it only reaches down when it's twisted
-  float wide = 8 + (14 + 52 * sinf(p.a[CLAW] * DEG)) * fabsf(sinf(p.a[TWIST] * DEG));
-  if (elbowAt(p).up < 27 || ballHits(w, 27) || ballHits(along(w, 70, angle), 27)) return true;
+  float wide = 5 + 45 * sinf(p.a[CLAW] / 2 * DEG);     // how far the fingertips are from the middle
+  if (elbowAt(p).up < 27 || ballHits(w, 27) || ballHits(along(w, 60, angle), 27) || ballHits(along(w, 100, angle), 43)) return true;
   Point tip = along(w, HAND, angle);
   return ballHits(tip, 10) || tip.up < wide * fabsf(cosf(angle * DEG)) + 4;
 }

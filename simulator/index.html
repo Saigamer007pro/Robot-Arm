@@ -136,14 +136,14 @@ const sliders = NAMES.map(([name, lo, hi, v]) => {
   s.addEventListener('input', endDemo);
   return s;
 });
-const small = [0, 0, 90, 0, 0, 45], down = { rec: false, play: false };
+const small = [0, 0, 90, 0, 0, 45], down = { rec: 0, play: 0 };
 let moving = true, stopped = false, demo = null;
 const toggle = (id, on) => $(id).setAttribute('aria-pressed', on);
 $('move').onclick = () => { endDemo(); moving = !moving; toggle('move', moving); };
 $('stop').onclick = () => { endDemo(); stopped = !stopped; toggle('stop', stopped); };
-const tap = async id => { down[id] = true; await new Promise(r => setTimeout(r, 120)); down[id] = false; };
+const tap = id => { down[id] = 0.12; };                // seconds left, so a slow computer can't miss it
 $('rec').onclick = () => { if (arm.state() === 0) return; tap('rec'); };
-$('play').onclick = () => { endDemo(); if (arm.state() === 2) { moving = false; toggle('move', false); } tap('play'); };
+$('play').onclick = () => { endDemo(); if (arm.state() !== 4) { moving = false; toggle('move', false); } tap('play'); };
 
 // "Show me": pick the cube up and put it down somewhere else
 const STEPS = [
@@ -182,7 +182,8 @@ function step(dt) {
   if (demo) runDemo(dt);
   sliders.forEach((s, i) => small[i] = i === 5 ? 45 - s.value : +s.value);
   floats(arm.small()).set(small);
-  arm.update(moving | down.rec << 1 | down.play << 2 | stopped << 3, dt);
+  arm.update(moving | (down.rec > 0) << 1 | (down.play > 0) << 2 | stopped << 3, dt);
+  down.rec -= dt; down.play -= dt;
   const big = floats(arm.big());
   bend(false, 's_', small); bend(true, '', big);
   scene.updateMatrixWorld();

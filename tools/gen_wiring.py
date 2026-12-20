@@ -87,7 +87,7 @@ wire([(440, py + 102), (440, py + 124), (830, py + 124), (830, py + 102)], BLACK
 text(635, py + 144, "-", 18, "middle", True)
 out.append(f'<rect x="1010" y="{py + 22}" width="130" height="80" rx="8" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>')
 text(1075, py + 56, "Capacitor", 15, "middle", True)
-text(1075, py + 80, "stripe to -", 13, "middle")
+text(1075, py + 80, "if the board has none", 11, "middle")
 wire([(970, py + 46), (1010, py + 46)], RED, 4)
 wire([(970, py + 80), (1010, py + 80)], BLACK, 4)
 

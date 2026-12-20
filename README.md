@@ -53,37 +53,38 @@ Download this repo and open `simulator/index.html` (it needs internet for the 3D
 | # | Part | Needed | AED | USD | Link |
 |---|------|--------|-----|-----|------|
 | 1 | ESP32 board, WROOM-32, 30 pins, USB-C, pins soldered | 1 | 17.59 | $4.79 | [AliExpress](https://www.aliexpress.com/item/1005006863895185.html) |
-| 2 | Strong motor for the shoulder: 25 kg servo, 180 degrees (like DS3225) | 1 | 45.00* | $12.25* | [search](https://www.aliexpress.com/w/wholesale-DS3225-25kg-servo-180-degree.html) |
-| 3 | Motors for turn, elbow and wrist: MG996R, 180 degrees, metal gears | 3 | 45.00* | $12.25* | [search](https://www.aliexpress.com/w/wholesale-MG996R-servo-180-degree.html) |
-| 4 | Round metal servo horn, 25T, 20 mm wide, M3 holes | 4 | 12.00* | $3.27* | [search](https://www.aliexpress.com/w/wholesale-25T-metal-servo-horn-round-disc.html) |
-| 5 | Small motor: MG90S, metal gears, 180 degrees | 2 | 18.00* | $4.90* | [search](https://www.aliexpress.com/w/wholesale-MG90S-servo-180-metal-gear.html) |
-| 6 | Motor board PCA9685, 16 channels | 1 | 12.00* | $3.27* | [search](https://www.aliexpress.com/w/wholesale-PCA9685-16-channel-servo-driver.html) |
-| 7 | Potentiometer WH148, B10K, 3 legs, 15 mm shaft | 6 (pack of 10) | 10.00* | $2.72* | [search](https://www.aliexpress.com/w/wholesale-WH148-B10K-potentiometer-15mm-10pcs.html) |
-| 8 | Emergency stop button, 22 mm, 1NO1NC, stays down | 1 | 10.00* | $2.72* | [search](https://www.aliexpress.com/w/wholesale-22mm-emergency-stop-button-1NO1NC.html) |
-| 9 | Push button, 12 mm, springs back | 3 | 6.00* | $1.63* | [search](https://www.aliexpress.com/w/wholesale-PBS-33B-12mm-momentary-push-button.html) |
+| 2 | Strong motor for the shoulder: DS3225 servo, 25 kg, 180 degrees | 1 | 59.74 | $16.27 | [search](https://www.aliexpress.com/w/wholesale-DS3225-25kg-servo-180-degree.html) |
+| 3 | Motors for turn, elbow and wrist: MG996R, 180 degrees, metal gears | 3 | 51.24 | $13.95 | [search](https://www.aliexpress.com/w/wholesale-MG996R-servo-180-degree.html) |
+| 4 | Round metal servo horn, 25T, M3 holes | 4 (pack of 5) | 32.11 | $8.74 | [search](https://www.aliexpress.com/w/wholesale-25T-metal-servo-horn-round-disc.html) |
+| 5 | Small motor: MG90S, metal gears, 180 degrees | 2 (pack of 4) | 38.52 | $10.49 | [search](https://www.aliexpress.com/w/wholesale-MG90S-servo-180-metal-gear.html) |
+| 6 | Motor board PCA9685, 16 channels | 1 | 11.54 | $3.14 | [search](https://www.aliexpress.com/w/wholesale-PCA9685-16-channel-servo-driver.html) |
+| 7 | Potentiometer WH148, 2K, linear, 3 legs | 6 (pack of 10) | 13.02 | $3.55 | [search](https://www.aliexpress.com/w/wholesale-WH148-linear-potentiometer-10pcs.html) |
+| 8 | Emergency stop button, 22 mm, 1NO1NC, stays down | 1 | 33.67 | $9.17 | [search](https://www.aliexpress.com/w/wholesale-22mm-emergency-stop-button-1NO1NC.html) |
+| 9 | Push button, 12 mm, springs back | 3 (pack of 6) | 12.22 | $3.33 | [search](https://www.aliexpress.com/w/wholesale-12mm-momentary-push-button-6-colors.html) |
 | 10 | RGB light module KY-016, 4 pins | 1 | 3.10 | $0.84 | [AliExpress](https://www.aliexpress.com/item/32763494360.html) |
-| 11 | Power supply 6 V 5 A, plug 5.5 x 2.1 mm | 1 | 35.00* | $9.53* | [search](https://www.aliexpress.com/w/wholesale-6V-5A-power-supply-adapter-5.5x2.1.html) |
-| 12 | Power socket 5.5 x 2.1 mm with screw terminals | 1 | 4.00* | $1.09* | [search](https://www.aliexpress.com/w/wholesale-DC-female-jack-5.5x2.1-screw-terminal-adapter.html) |
-| 13 | Capacitor 1000 uF, 16 V | 1 | 3.00* | $0.82* | [search](https://www.aliexpress.com/w/wholesale-1000uF-16V-electrolytic-capacitor.html) |
-| 14 | Servo extension cable, 100 cm, male to female | 6 | 24.00* | $6.54* | [search](https://www.aliexpress.com/w/wholesale-servo-extension-cable-100cm.html) |
+| 11 | Power supply 6 V 5 A, plug 5.5 x 2.5 mm | 1 | 45.15 | $12.29 | [search](https://www.aliexpress.com/w/wholesale-6V-5A-power-supply-adapter.html) |
+| 12 | EU to UK plug adapter with a fuse | 1 | 11.71 | $3.19 | [search](https://www.aliexpress.com/w/wholesale-EU-to-UK-plug-adapter-fused.html) |
+| 13 | Power socket 5.5 x 2.5 mm with screw terminals | 1 (pack of 5) | 16.26 | $4.43 | [search](https://www.aliexpress.com/w/wholesale-DC-female-jack-5.5x2.5-screw-terminal-adapter.html) |
+| 14 | Servo extension cable, 100 cm, male to female | 6 (pack of 10) | 30.31 | $8.25 | [search](https://www.aliexpress.com/w/wholesale-servo-extension-cable-100cm.html) |
 | 15 | Jumper wires, female to female, 20 cm | 9 (pack of 40) | 9.80 | $2.67 | [AliExpress](https://www.aliexpress.com/item/1005009533903770.html) |
-| 16 | Thin wire, 26 to 28 AWG, different colours | about 5 m | 12.00* | $3.27* | [search](https://www.aliexpress.com/w/wholesale-28AWG-silicone-wire-kit.html) |
-| 17 | Thick wire, 18 or 20 AWG, red and black | 1 m each | 6.00* | $1.63* | [search](https://www.aliexpress.com/w/wholesale-20AWG-silicone-wire-red-black.html) |
-| 18 | M3 x 10 mm self-tapping screws | 50 | 8.00* | $2.18* | [search](https://www.aliexpress.com/w/wholesale-M3x10-self-tapping-screws-50pcs.html) |
+| 16 | Thick wire, 20 AWG, red and black | 1 m (pack of 5 m) | 17.96 | $4.89 | [search](https://www.aliexpress.com/w/wholesale-20AWG-silicone-wire-red-black-2-pin.html) |
+| 17 | USB-C cable that carries data | 1 | 16.80 | $4.57 | [search](https://www.aliexpress.com/w/wholesale-UGREEN-USB-A-to-type-C-cable.html) |
+| 18 | M3 x 10 mm self-tapping screws, pan head | 1 pack of 50 | 9.99 | $2.72 | [AliExpress](https://www.aliexpress.com/item/1005006485223267.html) |
 | 19 | M3 x 6 mm self-tapping screws | 6 (pack of 50) | 8.19 | $2.23 | [AliExpress](https://www.aliexpress.com/item/1005009385119995.html) |
-| 20 | M3 x 8 mm machine screws | 16 | 5.00* | $1.36* | [search](https://www.aliexpress.com/w/wholesale-M3x8-machine-screws.html) |
-| 21 | M8 x 60 mm hex bolt and M8 nut | 1 | 6.00* | $1.63* | [search](https://www.aliexpress.com/w/wholesale-M8x60-hex-bolt-nut.html) |
-| 22 | 3D-printed parts (28 pieces) | 1 | 121.19* | $33.00* | [case files](https://github.com/Saigamer007pro/Robot-Arm/tree/main/hardware/stl) |
-| 23 | Shipping | 1 | 55.09* | $15.00* |  |
-| | **Total** | | **475.96** | **$129.59** | |
+| 20 | M3 x 8 mm machine screws | 16 (pack of 25) | 6.05 | $1.65 | [search](https://www.aliexpress.com/w/wholesale-M3x8-machine-screws.html) |
+| 21 | M8 x 60 mm screw with a knob | 1 (pack of 3) | 15.38 | $4.19 | [search](https://www.aliexpress.com/w/wholesale-M8x60-star-knob-screw.html) |
+| 22 | M8 hex nut, DIN 934 | 1 (pack of 20) | 14.83 | $4.04 | [search](https://www.aliexpress.com/w/wholesale-M8-hex-nut-DIN934.html) |
+| 23 | 3D-printed parts (27 pieces) | 1 | 121.19* | $33.00* | [case files](https://github.com/Saigamer007pro/Robot-Arm/tree/main/hardware/stl) |
+| 24 | Shipping | 1 | 0.00 | $0.00 |  |
+| | **Total** | | **596.37** | **$162.39** | |
 
-Prices with a * are guesses, and *search* links show you a list to pick from. Notes on which option to pick are in [BOM.csv](BOM.csv). You also need a soldering iron, hot glue, a few rubber bands and a screwdriver.
+These are the prices in my AliExpress cart on 20 December 2026, and they change a lot. The price with a * is an estimate. *Search* links show you a list to pick from. Notes on which option to pick are in [BOM.csv](BOM.csv). You also need a soldering iron, hot glue, a few rubber bands and a screwdriver.
 
 ## Wiring
 
 ![Wiring](docs/images/wiring.svg)
 
-You have to solder wires to the 6 potentiometers and the 3 buttons. Everything else plugs in or has screws. Leave enough slack at every joint, so the wires don't pull when the arm moves.
+You have to solder wires to the 6 potentiometers and the 3 buttons, and two wires (VCC and GND) to the free end of the motor board. Everything else plugs in or has screws. For the thin wires, cut up the 4 spare extension cables. The capacitor is only needed if your motor board doesn't have one. Leave enough slack at every joint, so the wires don't pull when the arm moves.
 
 ## Put the code on it
 
@@ -98,7 +99,7 @@ You have to solder wires to the 6 potentiometers and the 3 buttons. Everything e
 
 **Measure first.** Sellers make motors in slightly different sizes, mostly the MG996R. If yours are different, change the numbers at the top of `hardware/arm.py` and run it again.
 
-**Print** the files in `hardware/stl`. They're already the right way round. Print `big_pin` and `big_finger` 3 times and the others once. For the `big_` files, use 4 walls and 40% infill. For the `small_` files, 2 walls and 15% are enough. Dark grey, orange and white look like the pictures.
+**Print** the files in `hardware/stl`. They're already the right way round. Print `big_pin` and `big_finger` 3 times and the others once. Skip `big_screw_knob` if your clamp screw already has a knob. For the `big_` files, use 4 walls and 40% infill. For the `small_` files, 2 walls and 15% are enough. Dark grey, orange and white look like the pictures.
 
 ### 1. Test on the table
 
@@ -122,7 +123,7 @@ Every time you put a part on a motor, put it on in the home pose. The metal horn
 8. Screw the other small motor into the front of the palm. Put its horn into the slot of `big_claw_gear`, and push the gear on.
 9. Slide the three fingers onto their posts, all opened the same way: their tips point sideways, not to the middle. Put `big_claw_plate` in front with three screws (M3 x 10). Close the claw by hand, slowly. If the tips don't meet, move a finger by one tooth.
 10. Wrap a bit of rubber band around each fingertip, so things don't slip.
-11. Put the nut in the clamp. Glue the knob to the bolt's head, screw it in and put the pad on top.
+11. Put the nut in the clamp. Screw in the M8 screw with the knob (for a plain bolt, glue `big_screw_knob` to its head) and put the pad on top.
 
 Press PLAY once to end the setup.
 

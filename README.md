@@ -54,10 +54,10 @@ Download this repo and open `simulator/index.html` (it needs internet for the 3D
 |---|------|--------|-----|-----|------|
 | 1 | ESP32 board, WROOM-32, 30 pins, USB-C, pins soldered | 1 | 17.59 | $4.79 | [AliExpress](https://www.aliexpress.com/item/1005006863895185.html) |
 | 2 | Strong motor for the shoulder: DS3225 servo, 25 kg, 180 degrees | 1 | 59.74 | $16.27 | [search](https://www.aliexpress.com/w/wholesale-DS3225-25kg-servo-180-degree.html) |
-| 3 | Motors for turn, elbow and wrist: MG996R, 180 degrees, metal gears | 3 | 51.24 | $13.95 | [search](https://www.aliexpress.com/w/wholesale-MG996R-servo-180-degree.html) |
+| 3 | Motors for turn, elbow and wrist: MG996R, 180 degrees, metal gears | 3 | 51.24 | $13.95 | [AliExpress](https://www.aliexpress.com/item/1005011925852778.html) |
 | 4 | Round metal servo horn, 25T, M3 holes | 4 (pack of 5) | 32.11 | $8.74 | [search](https://www.aliexpress.com/w/wholesale-25T-metal-servo-horn-round-disc.html) |
-| 5 | Small motor: MG90S, metal gears, 180 degrees | 2 (pack of 4) | 38.52 | $10.49 | [search](https://www.aliexpress.com/w/wholesale-MG90S-servo-180-metal-gear.html) |
-| 6 | Motor board PCA9685, 16 channels | 1 | 11.54 | $3.14 | [search](https://www.aliexpress.com/w/wholesale-PCA9685-16-channel-servo-driver.html) |
+| 5 | Small motor: MG90S, metal gears, 180 degrees | 2 (pack of 4) | 49.87 | $13.58 | [search](https://www.aliexpress.com/w/wholesale-MG90S-servo-180-metal-gear.html) |
+| 6 | Motor board PCA9685, 16 channels | 1 | 7.53 | $2.05 | [search](https://www.aliexpress.com/w/wholesale-PCA9685-16-channel-servo-driver.html) |
 | 7 | Potentiometer WH148, 2K, linear, 3 legs | 6 (pack of 10) | 13.02 | $3.55 | [search](https://www.aliexpress.com/w/wholesale-WH148-linear-potentiometer-10pcs.html) |
 | 8 | Emergency stop button, 22 mm, 1NO1NC, stays down | 1 | 33.67 | $9.17 | [search](https://www.aliexpress.com/w/wholesale-22mm-emergency-stop-button-1NO1NC.html) |
 | 9 | Push button, 12 mm, springs back | 3 (pack of 6) | 12.22 | $3.33 | [search](https://www.aliexpress.com/w/wholesale-12mm-momentary-push-button-6-colors.html) |
@@ -76,7 +76,7 @@ Download this repo and open `simulator/index.html` (it needs internet for the 3D
 | 22 | M8 hex nut, DIN 934 | 1 (pack of 20) | 14.83 | $4.04 | [search](https://www.aliexpress.com/w/wholesale-M8-hex-nut-DIN934.html) |
 | 23 | 3D-printed parts (27 pieces) | 1 | 121.19* | $33.00* | [case files](https://github.com/Saigamer007pro/Robot-Arm/tree/main/hardware/stl) |
 | 24 | Shipping | 1 | 0.00 | $0.00 |  |
-| | **Total** | | **596.37** | **$162.39** | |
+| | **Total** | | **603.71** | **$164.39** | |
 
 These are the prices in my AliExpress cart on 20 December 2026, and they change a lot. The price with a * is an estimate. *Search* links show you a list to pick from. Notes on which option to pick are in [BOM.csv](BOM.csv). You also need a soldering iron, hot glue, a few rubber bands and a screwdriver.
 

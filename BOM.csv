@@ -1,10 +1,10 @@
 Item,Part,Qty,Price (AED),Price (USD),Link,Notes
 1,ESP32 board; WROOM-32; 30 pins; USB-C; pins soldered,1,17.59,4.79,https://www.aliexpress.com/item/1005006863895185.html,Option: Type C. Must be the normal ESP32; not S3 or C3
 2,Strong motor for the shoulder: DS3225 servo; 25 kg; 180 degrees,1,59.74,16.27,https://www.aliexpress.com/w/wholesale-DS3225-25kg-servo-180-degree.html,Option: DS3225SG 25KG 180. Not 270 or 360. Body 40 x 20 x 40.5 mm
-3,Motors for turn; elbow and wrist: MG996R; 180 degrees; metal gears,3,51.24,13.95,https://www.aliexpress.com/w/wholesale-MG996R-servo-180-degree.html,Option: MG996R 180 Metal. AED 17.08 each
+3,Motors for turn; elbow and wrist: MG996R; 180 degrees; metal gears,3,51.24,13.95,https://www.aliexpress.com/item/1005011925852778.html,Option: MG996R 180 Metal. AED 17.08 each
 4,Round metal servo horn; 25T; M3 holes,4 (pack of 5),32.11,8.74,https://www.aliexpress.com/w/wholesale-25T-metal-servo-horn-round-disc.html,Option: 5PCS. Must say 25T
-5,Small motor: MG90S; metal gears; 180 degrees,2 (pack of 4),38.52,10.49,https://www.aliexpress.com/w/wholesale-MG90S-servo-180-metal-gear.html,Option: 4pcs MG90S-180. One-time offer price; not the 360 degree version
-6,Motor board PCA9685; 16 channels,1,11.54,3.14,https://www.aliexpress.com/w/wholesale-PCA9685-16-channel-servo-driver.html,With the green screw terminal. This one already has a capacitor on it
+5,Small motor: MG90S; metal gears; 180 degrees,2 (pack of 4),49.87,13.58,https://www.aliexpress.com/w/wholesale-MG90S-servo-180-metal-gear.html,Option: 4pcs MG90S-180. Not the 360 degree version
+6,Motor board PCA9685; 16 channels,1,7.53,2.05,https://www.aliexpress.com/w/wholesale-PCA9685-16-channel-servo-driver.html,One-time offer price. With the green screw terminal. This one already has a capacitor on it
 7,Potentiometer WH148; 2K; linear; 3 legs,6 (pack of 10),13.02,3.55,https://www.aliexpress.com/w/wholesale-WH148-linear-potentiometer-10pcs.html,Option: 2K Ohm. 10K works too; not 500K
 8,Emergency stop button; 22 mm; 1NO1NC; stays down,1,33.67,9.17,https://www.aliexpress.com/w/wholesale-22mm-emergency-stop-button-1NO1NC.html,Option: 1NO1NC. Must have 4 separate terminals. Never use one with 3 pins: it would put 6 V into the ESP32
 9,Push button; 12 mm; springs back,3 (pack of 6),12.22,3.33,https://www.aliexpress.com/w/wholesale-12mm-momentary-push-button-6-colors.html,6 colours. Must be momentary; not self-locking
@@ -23,4 +23,4 @@ Item,Part,Qty,Price (AED),Price (USD),Link,Notes
 22,M8 hex nut; DIN 934,1 (pack of 20),14.83,4.04,https://www.aliexpress.com/w/wholesale-M8-hex-nut-DIN934.html,Any normal M8 nut works; not a lock nut
 23,3D-printed parts (27 pieces),1,121.19,33.00,https://github.com/Saigamer007pro/Robot-Arm/tree/main/hardware/stl,Estimate: about 660 g at $50 per kg; with the walls and infill from the README
 24,Shipping,1,0.00,0.00,,Free on this AliExpress order
-,Total,,596.37,162.39,,1 USD = 3.6725 AED
+,Total,,603.71,164.39,,1 USD = 3.6725 AED
